@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">سكانر الورق</string>
+    <string name="scan">مسح مستند جديد</string>
+    <string name="share">مشاركة PDF</string>
+    <string name="save">حفظ في التنزيلات</string>
+    <string name="preview">معاينة الصفحة الأولى</string>
+    <string name="empty_hint">اضغط على «مسح مستند جديد»\nوصوّر الورقة بالكاميرا</string>
+    <string name="page_count">عدد الصفحات: %1$d</string>
+    <string name="saved">تم الحفظ في Download/PaperScanner</string>
+    <string name="save_failed">تعذر الحفظ</string>
+    <string name="scan_failed">فشل بدء السكانر: %1$s</string>
+</resources>
